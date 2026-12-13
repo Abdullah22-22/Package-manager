@@ -1,0 +1,7 @@
+.env
+!src/test/resources/.env
+
+src/main/java/Database.java
+
+target/
+.idea/
