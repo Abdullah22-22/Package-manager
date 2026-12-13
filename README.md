@@ -2,6 +2,15 @@
 
 *the fight of gods: pacman vs pakettimies, who will come out victorious*
 
+> **Team project.** Pakettimies was started by a team of four students in sprints 1–4.
+> After sprint 4 the team was reorganized and merged with the MallPlanner team: I and
+> a teammate joined, and the merged team chose to continue Pakettimies through sprints 5–8.
+> My own part is listed under [Authors](#15-authors).
+>
+> The team's original repository is private, so this is my personal copy. It was moved
+> here in a single commit, so the full commit history is not shown. I'm happy to walk you
+> through the original history and my part of the work on request.
+
 ## 1. Overview
 
 Pakettimies is a package manager you host yourself. You create repositories, put
